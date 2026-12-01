@@ -8,7 +8,7 @@ use strum_macros::EnumIter;
 advent_of_code::solution!(16);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let data_cells: Vec<MapCell> = data.into_iter().map(MapCell::from).collect();
 
     let mut matrix = Matrix {
@@ -46,7 +46,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let data_cells: Vec<MapCell> = data.into_iter().map(MapCell::from).collect();
 
     let mut matrix = Matrix {

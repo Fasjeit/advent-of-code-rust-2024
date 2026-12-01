@@ -5,10 +5,10 @@ use itertools::Itertools;
 advent_of_code::solution!(19);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let mut data: Vec<&str> = input.split("\r\n\r\n").collect();
+    let mut data: Vec<&str> = input.trim_end().split("\r\n\r\n").collect();
     if data.len() < 2 {
         // Actual data split.
-        data = input.split("\n\n").collect();
+        data = input.trim_end().split("\n\n").collect();
     }
     let patterns_data = data[0];
     let targets_data = data[1];
@@ -51,7 +51,7 @@ pub fn part_two(input: &str) -> Option<u64> {
 
     //dbg!(result);
 
-    Some(result as u64)
+    Some(result)
 }
 
 fn is_target_possible(target: &str, patterns: &HashMap<usize, Vec<String>>) -> bool {

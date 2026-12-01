@@ -5,7 +5,7 @@ use itertools::Itertools;
 advent_of_code::solution!(24);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let mut circuit = parse_circuit(input);
+    let mut circuit = parse_circuit(input.trim_end());
 
     circuit.exe();
     let result = circuit.output();
@@ -51,7 +51,7 @@ pub fn part_two(input: &str) -> Option<String> {
     // * - sometimes I saw only one output when swapping outputs, and sometimes even inf cycle.
     // maybe only if swapping outputs that do not involve in z computations in any way.
 
-    let circuit = parse_circuit(input);
+    let circuit = parse_circuit(input.trim_end());
 
     let result = circuit.check_gates_correctness();
 

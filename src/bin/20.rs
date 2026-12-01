@@ -8,11 +8,11 @@ use strum_macros::EnumIter;
 advent_of_code::solution!(20);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    solve_part_one(input, 100)
+    solve_part_one(input.trim_end(), 100)
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    solve_part_two(input, 100, 20)
+    solve_part_two(input.trim_end(), 100, 20)
 }
 
 fn solve_part_one(input: &str, threshold: u64) -> Option<u64> {

@@ -9,6 +9,7 @@ advent_of_code::solution!(22);
 pub fn part_one(input: &str) -> Option<u64> {
     let mut secrets: Vec<u64> = Vec::new();
     input
+        .trim_end()
         .lines()
         .for_each(|l| secrets.push(l.parse().expect("Expected u64")));
 
@@ -30,6 +31,7 @@ pub fn part_two_single_thread(input: &str) -> Option<u64> {
 
     let mut secrets: Vec<u64> = Vec::new();
     input
+        .trim_end()
         .lines()
         .for_each(|l| secrets.push(l.parse().expect("Expected u64")));
 

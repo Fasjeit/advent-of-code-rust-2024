@@ -8,13 +8,13 @@ advent_of_code::solution!(18);
 pub fn part_one(input: &str) -> Option<u64> {
     let size = Size { x: 71, y: 71 };
     let bytes_number = 1024;
-    solve_part_1(input, size, bytes_number)
+    solve_part_1(input.trim_end(), size, bytes_number)
 }
 
 pub fn part_two(input: &str) -> Option<String> {
     let size = Size { x: 71, y: 71 };
     let bytes_number = 1024;
-    solve_part_2(input, size, bytes_number)
+    solve_part_2(input.trim_end(), size, bytes_number)
 }
 
 #[allow(clippy::let_and_return)]

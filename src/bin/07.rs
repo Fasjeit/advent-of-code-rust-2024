@@ -1,7 +1,7 @@
 advent_of_code::solution!(7);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let data = parse_input(input);
+    let data = parse_input(input.trim_end());
     let mut acc_answer = 0;
     for (target, numbers) in data {
         //dbg!(&target);
@@ -19,7 +19,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    let data = parse_input(input);
+    let data = parse_input(input.trim_end());
     let mut acc_answer = 0;
     for (target, numbers) in data {
         //dbg!(&target);

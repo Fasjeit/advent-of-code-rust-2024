@@ -33,3 +33,8 @@ itertools = "0.13.0"
 strum = "0.26"
 strum_macros = "0.26"
 indexmap = "2.7.0"
+
+
+[lints.clippy]
+needless_range_loop = "allow"
+explicit_counter_loop = "allow"

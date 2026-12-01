@@ -5,11 +5,11 @@ use std::str::FromStr;
 advent_of_code::solution!(5);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    solve(input, &Day5::Part1)
+    solve(input.trim_end(), &Day5::Part1)
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    solve(input, &Day5::Part2)
+    solve(input.trim_end(), &Day5::Part2)
 }
 
 enum Day5 {

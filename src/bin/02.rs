@@ -4,7 +4,7 @@ use std::str::FromStr;
 advent_of_code::solution!(2);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    let (data, _) = parse_row_input::<u32>(input);
+    let (data, _) = parse_row_input::<u32>(input.trim_end());
     let result = data.into_iter().fold(0, |acc, row| {
         acc + if check_row_stable(&row, false) { 1 } else { 0 }
     });
@@ -13,7 +13,7 @@ pub fn part_one(input: &str) -> Option<u32> {
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    let (data, _) = parse_row_input::<u32>(input);
+    let (data, _) = parse_row_input::<u32>(input.trim_end());
     let result = data.into_iter().fold(0, |acc, row| {
         acc + if check_row_stable(&row, true) { 1 } else { 0 }
     });

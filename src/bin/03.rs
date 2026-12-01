@@ -1,12 +1,12 @@
 advent_of_code::solution!(3);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    let result = state_machine_parser(input);
+    let result = state_machine_parser(input.trim_end());
     Some(result)
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    let result = state_machine_parser_with_do(input);
+    let result = state_machine_parser_with_do(input.trim_end());
     Some(result)
 }
 

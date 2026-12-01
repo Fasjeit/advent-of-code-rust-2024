@@ -5,10 +5,10 @@ use std::str::FromStr;
 advent_of_code::solution!(15);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let mut data: Vec<&str> = input.split("\r\n\r\n").collect();
+    let mut data: Vec<&str> = input.trim_end().split("\r\n\r\n").collect();
     if data.len() < 2 {
         // Actual data split.
-        data = input.split("\n\n").collect();
+        data = input.trim_end().split("\n\n").collect();
     }
     let map_data = data[0];
     let commands_data = data[1];
@@ -42,10 +42,10 @@ pub fn part_one(input: &str) -> Option<u64> {
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    let mut data: Vec<&str> = input.split("\r\n\r\n").collect();
+    let mut data: Vec<&str> = input.trim_end().split("\r\n\r\n").collect();
     if data.len() < 2 {
         // Actual data split.
-        data = input.split("\n\n").collect();
+        data = input.trim_end().split("\n\n").collect();
     }
     let map_data = data[0];
     let commands_data = data[1];

@@ -4,12 +4,12 @@ advent_of_code::solution!(14);
 
 pub fn part_one(input: &str) -> Option<u32> {
     const MAP_SIZE: Index = Index { x: 101, y: 103 };
-    solve_part_1(input, MAP_SIZE)
+    solve_part_1(input.trim_end(), MAP_SIZE)
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
     const MAP_SIZE: Index = Index { x: 101, y: 103 };
-    solve_part_2(input, MAP_SIZE)
+    solve_part_2(input.trim_end(), MAP_SIZE)
 }
 
 fn solve_part_1(input: &str, map_size: Index) -> Option<u32> {

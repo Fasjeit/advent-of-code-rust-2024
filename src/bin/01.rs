@@ -5,7 +5,7 @@ use std::str::FromStr;
 advent_of_code::solution!(1);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    let (mut first, mut second, size) = parse_2_column_input_same_size::<u32>(input);
+    let (mut first, mut second, size) = parse_2_column_input_same_size::<u32>(input.trim_end());
 
     first.sort();
     second.sort();
@@ -19,7 +19,7 @@ pub fn part_one(input: &str) -> Option<u32> {
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    let (first, second, size) = parse_2_column_input_same_size::<u32>(input);
+    let (first, second, size) = parse_2_column_input_same_size::<u32>(input.trim_end());
 
     // Create hash_map for first list.
     let mut first_table = HashMap::with_capacity(size);

@@ -1,7 +1,7 @@
 advent_of_code::solution!(9);
 
 pub fn part_one(input: &str) -> Option<u64> {
-    let compressed_form = parse_compressed_form(input);
+    let compressed_form = parse_compressed_form(input.trim_end());
     //dbg!(&compressed_form);
 
     let mut sparse_form = create_sparse_form(compressed_form);
@@ -16,7 +16,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    let compressed_form = parse_compressed_form(input);
+    let compressed_form = parse_compressed_form(input.trim_end());
     //dbg!(&compressed_form);
 
     let mut sparse_form = create_sparse_form(compressed_form);

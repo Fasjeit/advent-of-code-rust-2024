@@ -5,13 +5,13 @@ advent_of_code::solution!(11);
 pub fn part_one(input: &str) -> Option<u64> {
     const TOTAL_BLINKS: u32 = 25;
 
-    part_one_blinks(input, TOTAL_BLINKS)
+    part_one_blinks(input.trim_end(), TOTAL_BLINKS)
 }
 
 pub fn part_two(input: &str) -> Option<u128> {
     const TOTAL_BLINKS: u32 = 75;
 
-    part_two_blinks(input, TOTAL_BLINKS)
+    part_two_blinks(input.trim_end(), TOTAL_BLINKS)
 }
 
 pub fn part_one_blinks(input: &str, blinks: u32) -> Option<u64> {
@@ -49,7 +49,7 @@ pub fn part_two_blinks(input: &str, blinks: u32) -> Option<u128> {
     }
 
     let result = count.values().sum();
-    
+
     Some(result)
 }
 

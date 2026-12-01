@@ -4,7 +4,7 @@ advent_of_code::solution!(13);
 
 #[allow(non_snake_case)]
 pub fn part_one(input: &str) -> Option<u64> {
-    let inputs = parse_input(input);
+    let inputs = parse_input(input.trim_end());
 
     let mut acc_result = 0;
 
@@ -27,7 +27,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 
 #[allow(non_snake_case)]
 pub fn part_two(input: &str) -> Option<u64> {
-    let inputs = parse_input(input);
+    let inputs = parse_input(input.trim_end());
 
     let mut acc_result = 0;
 

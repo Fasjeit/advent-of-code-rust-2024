@@ -7,7 +7,7 @@ advent_of_code::solution!(23);
 pub fn part_one(input: &str) -> Option<u64> {
     // clique problem (finding all size 3 cliques)
 
-    let lines = input.lines();
+    let lines = input.trim_end().lines();
 
     // node - connections
     let mut nodes: HashMap<&str, HashSet<&str>> = HashMap::new();
@@ -75,7 +75,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 pub fn part_two(input: &str) -> Option<String> {
     // max clique problem
 
-    let lines = input.lines();
+    let lines = input.trim_end().lines();
 
     // node - connections
     // Use IndexMap for deterministic iteration over keys.

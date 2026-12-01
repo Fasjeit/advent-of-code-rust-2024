@@ -4,7 +4,7 @@ use std::str::FromStr;
 advent_of_code::solution!(12);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let data_cells: Vec<MapCell> = data
         .into_iter()
         .enumerate()
@@ -41,7 +41,7 @@ pub fn part_one(input: &str) -> Option<u32> {
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let data_cells: Vec<MapCell> = data
         .into_iter()
         .enumerate()

@@ -9,7 +9,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 
     let mut acc = 0;
 
-    for line in input.lines() {
+    for line in input.trim_end().lines() {
         let input_vec: Vec<char> = line.chars().collect();
         let result_main = main_keypad(&input_vec);
         let result_robot_1 = robot_keypad(&result_main);
@@ -30,7 +30,7 @@ pub fn part_one(input: &str) -> Option<u64> {
 }
 
 pub fn part_two(input: &str) -> Option<u64> {
-    part_two_robots(input, 25)
+    part_two_robots(input.trim_end(), 25)
 }
 
 pub fn part_two_robots(input: &str, robots: u64) -> Option<u64> {
@@ -50,7 +50,7 @@ pub fn part_two_robots(input: &str, robots: u64) -> Option<u64> {
         let numeric: u64 = numeric_part_string
             .parse()
             .expect("Error parsing numeric part");
-        let result = (result_robots as u64) * numeric;
+        let result = result_robots * numeric;
         acc += result;
     }
 

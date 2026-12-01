@@ -4,11 +4,11 @@ use std::str::FromStr;
 advent_of_code::solution!(4);
 
 pub fn part_one(input: &str) -> Option<u32> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let matrix = Matrix { size, data };
 
     let mut acc = 0;
-    
+
     for y in 0..size.y {
         for x in 0..size.x {
             //print!("{}", matrix[y][x]);
@@ -21,7 +21,7 @@ pub fn part_one(input: &str) -> Option<u32> {
 }
 
 pub fn part_two(input: &str) -> Option<u32> {
-    let (data, size) = parse_row_input_as_data_array::<char>(input);
+    let (data, size) = parse_row_input_as_data_array::<char>(input.trim_end());
     let matrix = Matrix { size, data };
 
     let mut acc = 0;
